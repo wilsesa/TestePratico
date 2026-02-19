@@ -1,0 +1,185 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\wilso\\source\\repos\\TestePratico\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D179D08B-87D9-43ED-8767-B3AF20C1579D}|TestePratico.csproj|c:\\users\\wilso\\source\\repos\\testepratico\\models\\endereco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D179D08B-87D9-43ED-8767-B3AF20C1579D}|TestePratico.csproj|solutionrelative:models\\endereco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D179D08B-87D9-43ED-8767-B3AF20C1579D}|TestePratico.csproj|c:\\users\\wilso\\source\\repos\\testepratico\\models\\contato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D179D08B-87D9-43ED-8767-B3AF20C1579D}|TestePratico.csproj|solutionrelative:models\\contato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D179D08B-87D9-43ED-8767-B3AF20C1579D}|TestePratico.csproj|c:\\users\\wilso\\source\\repos\\testepratico\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D179D08B-87D9-43ED-8767-B3AF20C1579D}|TestePratico.csproj|solutionrelative:models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D179D08B-87D9-43ED-8767-B3AF20C1579D}|TestePratico.csproj|c:\\users\\wilso\\source\\repos\\testepratico\\data\\clientes.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D179D08B-87D9-43ED-8767-B3AF20C1579D}|TestePratico.csproj|solutionrelative:data\\clientes.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D179D08B-87D9-43ED-8767-B3AF20C1579D}|TestePratico.csproj|c:\\users\\wilso\\source\\repos\\testepratico\\services\\clienteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D179D08B-87D9-43ED-8767-B3AF20C1579D}|TestePratico.csproj|solutionrelative:services\\clienteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D179D08B-87D9-43ED-8767-B3AF20C1579D}|TestePratico.csproj|c:\\users\\wilso\\source\\repos\\testepratico\\services\\contatoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D179D08B-87D9-43ED-8767-B3AF20C1579D}|TestePratico.csproj|solutionrelative:services\\contatoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D179D08B-87D9-43ED-8767-B3AF20C1579D}|TestePratico.csproj|c:\\users\\wilso\\source\\repos\\testepratico\\services\\enderecoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D179D08B-87D9-43ED-8767-B3AF20C1579D}|TestePratico.csproj|solutionrelative:services\\enderecoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D179D08B-87D9-43ED-8767-B3AF20C1579D}|TestePratico.csproj|c:\\users\\wilso\\source\\repos\\testepratico\\controllers\\contatoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D179D08B-87D9-43ED-8767-B3AF20C1579D}|TestePratico.csproj|solutionrelative:controllers\\contatoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D179D08B-87D9-43ED-8767-B3AF20C1579D}|TestePratico.csproj|c:\\users\\wilso\\source\\repos\\testepratico\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D179D08B-87D9-43ED-8767-B3AF20C1579D}|TestePratico.csproj|solutionrelative:controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D179D08B-87D9-43ED-8767-B3AF20C1579D}|TestePratico.csproj|c:\\users\\wilso\\source\\repos\\testepratico\\controllers\\enderecoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D179D08B-87D9-43ED-8767-B3AF20C1579D}|TestePratico.csproj|solutionrelative:controllers\\enderecoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Contato.cs",
+              "DocumentMoniker": "C:\\Users\\wilso\\source\\repos\\TestePratico\\Models\\Contato.cs",
+              "RelativeDocumentMoniker": "Models\\Contato.cs",
+              "ToolTip": "C:\\Users\\wilso\\source\\repos\\TestePratico\\Models\\Contato.cs",
+              "RelativeToolTip": "Models\\Contato.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T17:11:53.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Endereco.cs",
+              "DocumentMoniker": "C:\\Users\\wilso\\source\\repos\\TestePratico\\Models\\Endereco.cs",
+              "RelativeDocumentMoniker": "Models\\Endereco.cs",
+              "ToolTip": "C:\\Users\\wilso\\source\\repos\\TestePratico\\Models\\Endereco.cs",
+              "RelativeToolTip": "Models\\Endereco.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T17:09:44.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\wilso\\source\\repos\\TestePratico\\Models\\Cliente.cs",
+              "RelativeDocumentMoniker": "Models\\Cliente.cs",
+              "ToolTip": "C:\\Users\\wilso\\source\\repos\\TestePratico\\Models\\Cliente.cs",
+              "RelativeToolTip": "Models\\Cliente.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T14:49:59.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "clientes.json",
+              "DocumentMoniker": "C:\\Users\\wilso\\source\\repos\\TestePratico\\Data\\clientes.json",
+              "RelativeDocumentMoniker": "Data\\clientes.json",
+              "ToolTip": "C:\\Users\\wilso\\source\\repos\\TestePratico\\Data\\clientes.json",
+              "RelativeToolTip": "Data\\clientes.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-19T14:47:56.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EnderecoService.cs",
+              "DocumentMoniker": "C:\\Users\\wilso\\source\\repos\\TestePratico\\Services\\EnderecoService.cs",
+              "RelativeDocumentMoniker": "Services\\EnderecoService.cs",
+              "ToolTip": "C:\\Users\\wilso\\source\\repos\\TestePratico\\Services\\EnderecoService.cs",
+              "RelativeToolTip": "Services\\EnderecoService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwCYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T14:40:35.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ContatoService.cs",
+              "DocumentMoniker": "C:\\Users\\wilso\\source\\repos\\TestePratico\\Services\\ContatoService.cs",
+              "RelativeDocumentMoniker": "Services\\ContatoService.cs",
+              "ToolTip": "C:\\Users\\wilso\\source\\repos\\TestePratico\\Services\\ContatoService.cs",
+              "RelativeToolTip": "Services\\ContatoService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA5wCIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T14:39:05.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ClienteService.cs",
+              "DocumentMoniker": "C:\\Users\\wilso\\source\\repos\\TestePratico\\Services\\ClienteService.cs",
+              "RelativeDocumentMoniker": "Services\\ClienteService.cs",
+              "ToolTip": "C:\\Users\\wilso\\source\\repos\\TestePratico\\Services\\ClienteService.cs",
+              "RelativeToolTip": "Services\\ClienteService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA0wBUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T14:38:53.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EnderecosController.cs",
+              "DocumentMoniker": "C:\\Users\\wilso\\source\\repos\\TestePratico\\Controllers\\EnderecosController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EnderecosController.cs",
+              "ToolTip": "C:\\Users\\wilso\\source\\repos\\TestePratico\\Controllers\\EnderecosController.cs",
+              "RelativeToolTip": "Controllers\\EnderecosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T14:35:15.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ClientesController.cs",
+              "DocumentMoniker": "C:\\Users\\wilso\\source\\repos\\TestePratico\\Controllers\\ClientesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ClientesController.cs",
+              "ToolTip": "C:\\Users\\wilso\\source\\repos\\TestePratico\\Controllers\\ClientesController.cs",
+              "RelativeToolTip": "Controllers\\ClientesController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAIwDoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T17:58:57.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ContatosController.cs",
+              "DocumentMoniker": "C:\\Users\\wilso\\source\\repos\\TestePratico\\Controllers\\ContatosController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ContatosController.cs",
+              "ToolTip": "C:\\Users\\wilso\\source\\repos\\TestePratico\\Controllers\\ContatosController.cs",
+              "RelativeToolTip": "Controllers\\ContatosController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA2wBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T11:58:43.956Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

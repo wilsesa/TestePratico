@@ -1,0 +1,73 @@
+[
+  {
+    "Id": 1,
+    "Nome": "Maria da Silva",
+    "Email": "maria.silva@email.com",
+    "CPF": "123.456.789-09",
+    "RG": "12.345.678-9",
+    "Contatos": [],
+    "Enderecos": []
+  },
+  {
+    "Id": 2,
+    "Nome": "Wilson",
+    "Email": "wilson@email.com",
+    "CPF": "798.069.400-75",
+    "RG": "57.101.236-3",
+    "Contatos": [
+      {
+        "Id": 1,
+        "Tipo": "Comercial",
+        "DDD": 13,
+        "Telefone": 998877665,
+        "ClienteId": 0
+      }
+    ],
+    "Enderecos": [
+      {
+        "Id": 1,
+        "Tipo": "Residencial",
+        "CEP": "89428-095",
+        "Logradouro": "Coimbra",
+        "Numero": 10,
+        "Bairro": "Pari",
+        "Complemento": "Casa",
+        "Cidade": "S\u00E3o Paulo",
+        "Estado": "SP",
+        "Referencia": "Esta\u00E7\u00E3o",
+        "ClienteId": 0
+      }
+    ]
+  },
+  {
+    "Id": 3,
+    "Nome": "Angelina Jolie",
+    "Email": "angelina@email.com",
+    "CPF": "647.523.250-55",
+    "RG": "20.223.243-8",
+    "Contatos": [
+      {
+        "Id": 1,
+        "Tipo": "Celular",
+        "DDD": 11,
+        "Telefone": 991122334,
+        "ClienteId": 0
+      }
+    ],
+    "Enderecos": [
+      {
+        "Id": 1,
+        "Tipo": "Residencial",
+        "CEP": "03336-000",
+        "Logradouro": "Em\u00EDlia Marengo",
+        "Numero": 1000,
+        "Bairro": "Vila Regente Feij\u00F3",
+        "Complemento": "Casa",
+        "Cidade": "S\u00E3o Paulo",
+        "Estado": "SP",
+        "Referencia": "Ceret",
+        "ClienteId": 0
+      }
+    ]
+  }
+]
